@@ -1,0 +1,414 @@
+/* ===========================
+   Google Font
+===========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+/* ===========================
+   Animated Background
+===========================*/
+
+.circle{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(80px);
+
+    animation:float 10s infinite ease-in-out;
+
+}
+
+.c1{
+
+    width:300px;
+    height:300px;
+
+    background:#00d4ff;
+
+    top:-80px;
+    left:-60px;
+
+}
+
+.c2{
+
+    width:350px;
+    height:350px;
+
+    background:#8b5cf6;
+
+    bottom:-100px;
+    right:-80px;
+
+}
+
+.c3{
+
+    width:180px;
+    height:180px;
+
+    background:#38bdf8;
+
+    top:60%;
+    left:15%;
+
+}
+
+/* ===========================
+   Card
+===========================*/
+
+.calculator{
+
+    width:430px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    color:white;
+
+    box-shadow:
+
+    0 25px 50px rgba(0,0,0,.35);
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* ===========================
+   Header
+===========================*/
+
+.icon{
+
+    width:80px;
+
+    height:80px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    color:#00d4ff;
+
+    background:rgba(255,255,255,.12);
+
+    margin-bottom:18px;
+
+    animation:pulse 2s infinite;
+
+}
+
+h2{
+
+    font-weight:700;
+
+}
+
+.subtitle{
+
+    color:#d1d5db;
+
+    margin-bottom:30px;
+
+}
+
+/* ===========================
+   Input
+===========================*/
+
+.form-label{
+
+    color:#fff;
+
+    margin-bottom:10px;
+
+}
+
+.form-control{
+
+    height:58px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+.form-control::placeholder{
+
+    color:#cbd5e1;
+
+}
+
+.form-control:focus{
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    border:1px solid #00d4ff;
+
+    box-shadow:
+
+    0 0 20px #00d4ff;
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================
+   Button
+===========================*/
+
+.calculate-btn{
+
+    height:60px;
+
+    border:none;
+
+    border-radius:15px;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    background:linear-gradient(90deg,#00d4ff,#7c3aed);
+
+    transition:.4s;
+
+}
+
+.calculate-btn:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+    0 15px 35px rgba(0,212,255,.5);
+
+}
+
+.calculate-btn:active{
+
+    transform:scale(.96);
+
+}
+
+/* ===========================
+   Result
+===========================*/
+
+.result-card{
+
+    margin-top:35px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.06);
+
+    padding:20px;
+
+    animation:fadeUp 1.2s;
+
+}
+
+.result-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:20px 0;
+
+    color:white;
+
+}
+
+.result-item strong{
+
+    color:#00d4ff;
+
+}
+
+.badge{
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+}
+
+.adult{
+
+    background:#16a34a;
+
+}
+
+.vote{
+
+    background:#2563eb;
+
+}
+
+/* ===========================
+   Footer
+===========================*/
+
+.footer{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:#cbd5e1;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   Animations
+===========================*/
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-40px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 10px #00d4ff;
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+        box-shadow:0 0 30px #00d4ff;
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        box-shadow:0 0 10px #00d4ff;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Responsive
+===========================*/
+
+@media(max-width:576px){
+
+    .calculator{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+}
